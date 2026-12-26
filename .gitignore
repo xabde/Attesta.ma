@@ -1,0 +1,70 @@
+# Maven and Java
+target/
+build/
+out/
+*.class
+*.jar
+*.war
+*.ear
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+.run/
+
+# Eclipse
+.classpath
+.project
+.settings/
+.apt_generated/
+.factorypath
+.sts4-cache/
+
+# VS Code
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-local.yml
+application-local.yaml
+secrets/
+*.pem
+*.key
+*.jks
+*.p12
+*.pfx
+
+# Attesta.ma document storage
+/storage/
+uploads/
+
+# Postman - temporary exclusion
+.postman/
+postman/
+
+# Database backups
+*.sql
+*.dump
+*.db
+*.sqlite
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.bak
+.kotlin/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+# Internal QA reports - temporary exclusion
+/qa/reports/
+/qa/results/
